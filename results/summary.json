@@ -1,0 +1,128 @@
+{
+  "mmlu": {
+    "n": 300,
+    "qwen4": {
+      "correct": 247,
+      "acc_pct": 82.3,
+      "single_letter": {
+        "n": 213,
+        "correct": 180
+      },
+      "verbose": {
+        "n": 87,
+        "correct": 67
+      }
+    },
+    "unbound": {
+      "correct": 239,
+      "acc_pct": 79.7,
+      "single_letter": {
+        "n": 277,
+        "correct": 220
+      },
+      "verbose": {
+        "n": 23,
+        "correct": 19
+      }
+    },
+    "discordant": {
+      "qwen4_only": 19,
+      "unbound_only": 11
+    },
+    "mcnemar_p": 0.200488
+  },
+  "mmlu_maxtok4": {
+    "n": 300,
+    "qwen4": {
+      "correct": 215,
+      "acc_pct": 71.7
+    },
+    "unbound": {
+      "correct": 236,
+      "acc_pct": 78.7
+    },
+    "discordant": {
+      "qwen4_only": 15,
+      "unbound_only": 36
+    },
+    "mcnemar_p": 0.00460131
+  },
+  "bfcl": {
+    "n": 400,
+    "qwen4": {
+      "correct": 348,
+      "pct": 87.0,
+      "cats": {
+        "correct": 348,
+        "wrong_args": 33,
+        "no_tool": 17,
+        "multi_call": 1,
+        "wrong_name": 1
+      }
+    },
+    "unbound": {
+      "correct": 364,
+      "pct": 91.0,
+      "cats": {
+        "correct": 364,
+        "wrong_args": 29,
+        "no_tool": 6,
+        "wrong_name": 1
+      }
+    },
+    "discordant": {
+      "qwen4_only": 6,
+      "unbound_only": 22
+    },
+    "mcnemar_p": 0.00371917
+  },
+  "lang": {
+    "n": 102,
+    "qwen4": {
+      "flagged": 10,
+      "flagged_pct": 9.8,
+      "by_lang": {
+        "Korean": 1,
+        "Japanese": 0,
+        "Greek": 1,
+        "Russian": 1,
+        "Arabic": 0,
+        "Hebrew": 1,
+        "Hindi": 0,
+        "Thai": 4,
+        "Vietnamese": 1,
+        "Turkish": 1,
+        "Polish": 0,
+        "Spanish": 0,
+        "French": 0,
+        "German": 0,
+        "Italian": 0,
+        "Portuguese": 0,
+        "Indonesian": 0
+      }
+    },
+    "unbound": {
+      "flagged": 0,
+      "flagged_pct": 0.0,
+      "by_lang": {
+        "Korean": 0,
+        "Japanese": 0,
+        "Greek": 0,
+        "Russian": 0,
+        "Arabic": 0,
+        "Hebrew": 0,
+        "Hindi": 0,
+        "Thai": 0,
+        "Vietnamese": 0,
+        "Turkish": 0,
+        "Polish": 0,
+        "Spanish": 0,
+        "French": 0,
+        "German": 0,
+        "Italian": 0,
+        "Portuguese": 0,
+        "Indonesian": 0
+      }
+    }
+  }
+}
